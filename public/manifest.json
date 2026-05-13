@@ -1,0 +1,20 @@
+{
+  "short_name": "GreenGraze",
+  "name": "GreenGraze Farm",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "type": "image/png",
+      "sizes": "any"
+    },
+    {
+      "src": "logo.png",
+      "type": "image/png",
+      "sizes": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2f8f46",
+  "background_color": "#ffffff"
+}
